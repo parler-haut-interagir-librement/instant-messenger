@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=c2bcb2a38033482697ad665074d76421f661a25c1940b8027fabcf12720ca7b4 -->
+<!-- phil-dev source-sha256=0b205c52dcc0eca503cea85b43db3587adc363b22cd8c663e2173472aee5657b -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -9,7 +9,21 @@ Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachang
 
 ## Non publié
 
-La prochaine version est la 0.1.1-alpha.
+La prochaine version est la 0.1.2-alpha.
+
+### Modifié
+
+- Exige `phil/url` 0.1.6-alpha, publiée en même temps que cette version ; les versions antérieures ne sont plus
+  acceptées.
+
+### Sécurité
+
+- `InvalidHandle` ne copie plus l'entrée dans son message, qui peut aboutir dans un journal : un identifiant mal tapé
+  est le plus souvent le vrai, un nom d'utilisateur ou un numéro de téléphone. Le message nomme le service,
+  `The text is not a WhatsApp handle.`, et la nouvelle propriété `$input` garde les 100 premiers caractères de
+  l'entrée, pour un formulaire qui la remontre à la personne qui l'a tapée.
+
+## 0.1.1-alpha - 2026-12-01
 
 ### Sécurité
 
