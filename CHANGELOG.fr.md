@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=f05d46bbde3abe8a9af6d6b0ecf6a4af579ac18f3d2ff8cf6deb7bc0555d26f4 -->
+<!-- phil-dev source-sha256=9905882f4cdff3d68653750850ae6b93603fb61098c84982fb5a2a88d9f56b8a -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/instant-messenger` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.4-alpha - 2026-12-18
+
+### Modifié
+
+- Accepte `phil/url` 0.3, la version mineure qu'ouvre sa branche principale, ainsi que 0.2.
+- Accepte `phil/enums` 0.4, la version mineure qu'ouvre sa branche principale, ainsi que 0.3.
 
 ## 0.1.3-alpha - 2026-12-16
 
